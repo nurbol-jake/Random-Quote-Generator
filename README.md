@@ -4,6 +4,7 @@ Random Quote Generator
 
 Сайт: https://nurbol-jake.github.io/Random-Quote-Generator/
 Макет: https://www.figma.com/design/geWYyE2onGmqeDVdf1jotJ/Random-Quote-Generator-%E2%80%94-Design-v2?node-id=0-1&p=f&t=DQikd4bmkPoTxiSf-0
+Призентация https://docs.google.com/presentation/d/1otKRUbN1Dk5UdqtabdoZ4jUTsDVkjRWPLXkS0Mmvtpc/edit?usp=sharing
 Возможности
 Случайная цитата при открытии страницы
 Имя автора выводится под цитатой
