@@ -3,9 +3,7 @@ Random Quote Generator
 Приложение, которое показывает случайную цитату из открытого API. Интерфейс сделан по макету из Figma.
 
 Сайт: https://nurbol-jake.github.io/Random-Quote-Generator/
-Репозиторий: https://github.com/nurbol-jake/Random-Quote-Generator
-Макет: https://www.figma.com/design/geWYyE2onGmqeDVdf1jotJ
-
+Макет: https://www.figma.com/design/geWYyE2onGmqeDVdf1jotJ/Random-Quote-Generator-%E2%80%94-Design-v2?node-id=0-1&p=f&t=DQikd4bmkPoTxiSf-0
 Возможности
 Случайная цитата при открытии страницы
 Имя автора выводится под цитатой
